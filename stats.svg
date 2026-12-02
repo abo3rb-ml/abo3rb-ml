@@ -3,7 +3,7 @@
 <text x="25" y="35" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#F2A33A">GitHub stats</text>
 <text x="275" y="35" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#F2A33A">Top languages</text>
 <text x="25" y="75" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#F7F3E8" fill-opacity="0.8">Public repos</text>
-<text x="220" y="75" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#F7F3E8" text-anchor="end">2</text>
+<text x="220" y="75" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#F7F3E8" text-anchor="end">4</text>
 <text x="25" y="105" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#F7F3E8" fill-opacity="0.8">Stars earned</text>
 <text x="220" y="105" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#F7F3E8" text-anchor="end">0</text>
 <text x="25" y="135" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#F7F3E8" fill-opacity="0.8">Followers</text>
