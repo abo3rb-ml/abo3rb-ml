@@ -71,6 +71,7 @@ I learn Machine Learning by building projects that solve realistic problems, not
 Every project starts with a real problem and ends with documented lessons: the concepts, the results, and the mistakes. My latest work appears below automatically.
 
 <!-- PROJECTS:START -->
+- [**nyc-taxi-analysis**](https://github.com/abo3rb-ml/nyc-taxi-analysis) — Exploratory data analysis of NYC taxi trips to uncover peak demand hours, daily anomalies, and driver allocation insights. (Python)
 - [**test-linear-regression**](https://github.com/abo3rb-ml/test-linear-regression) — Test project: Linear Regression from scratch (Python)
 - [**test-nyc-taxi-eda**](https://github.com/abo3rb-ml/test-nyc-taxi-eda) — Test project: EDA on NYC taxi trips (Python)
 <!-- PROJECTS:END -->
