@@ -20,6 +20,7 @@
 
 I learn Machine Learning by building projects that solve realistic problems, not by only following courses. With every project I try to understand the concepts, the patterns, and the mistakes behind the code, not just get a result.
 
+أنا بتعلم الـ ML عن طريق بناء مشاريع بتحل مشاكل حقيقية، وبحاول أفهم المفاهيم والأنماط والأخطاء ورا كل كود، مش أوصل لنتيجة وبس.
 
 ## 🎯 What I care about
 
@@ -53,12 +54,9 @@ I learn Machine Learning by building projects that solve realistic problems, not
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=abo3rb-ml&show_icons=true&hide_border=true&bg_color=14213D&title_color=F2A33A&text_color=F7F3E8&icon_color=F2A33A&border_radius=12" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abo3rb-ml&layout=compact&hide_border=true&bg_color=14213D&title_color=F2A33A&text_color=F7F3E8&border_radius=12" alt="Top languages" />
+<img src="stats.svg" width="495" alt="GitHub stats" />
 
 <img src="https://streak-stats.demolab.com?user=abo3rb-ml&hide_border=true&background=14213D&ring=F2A33A&fire=F2A33A&currStreakNum=F7F3E8&sideNums=F7F3E8&currStreakLabel=F2A33A&sideLabels=F7F3E8&dates=F7F3E8&border_radius=12" alt="Streak stats" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abo3rb-ml&bg_color=14213D&color=F7F3E8&line=F2A33A&point=F7F3E8&area=true&area_color=F2A33A&hide_border=true&title_color=F2A33A" alt="Activity graph" />
 
 </div>
 
@@ -72,6 +70,10 @@ I learn Machine Learning by building projects that solve realistic problems, not
 
 ## 🚀 My projects
 
-Check the pinned repositories on my profile for my latest work.
+<!-- PROJECTS:START -->
+_Projects will appear here as I build them._
+<!-- PROJECTS:END -->
+
+More in the pinned repositories on my profile.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=14213D&height=100&section=footer" width="100%" alt="" />
