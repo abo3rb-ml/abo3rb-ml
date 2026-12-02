@@ -69,7 +69,8 @@ I learn Machine Learning by building projects that solve realistic problems, not
 ## 🚀 My projects
 
 <!-- PROJECTS:START -->
-_Projects will appear here as I build them._
+- [**test-linear-regression**](https://github.com/abo3rb-ml/test-linear-regression) — Test project: Linear Regression from scratch (Python)
+- [**test-nyc-taxi-eda**](https://github.com/abo3rb-ml/test-nyc-taxi-eda) — Test project: EDA on NYC taxi trips (Python)
 <!-- PROJECTS:END -->
 
 More in the pinned repositories on my profile.
