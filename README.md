@@ -20,8 +20,6 @@
 
 I learn Machine Learning by building projects that solve realistic problems, not by only following courses. With every project I try to understand the concepts, the patterns, and the mistakes behind the code, not just get a result.
 
-أنا بتعلم الـ ML عن طريق بناء مشاريع بتحل مشاكل حقيقية، وبحاول أفهم المفاهيم والأنماط والأخطاء ورا كل كود، مش أوصل لنتيجة وبس.
-
 ## 🎯 What I care about
 
 - 🧹 **Clean data work:** EDA, feature engineering, and avoiding data leakage
