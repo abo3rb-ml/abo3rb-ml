@@ -20,6 +20,8 @@
 
 I learn Machine Learning by building projects that solve realistic problems, not by only following courses. With every project I try to understand the concepts, the patterns, and the mistakes behind the code, not just get a result.
 
+أنا بتعلم الـ ML عن طريق بناء مشاريع بتحل مشاكل حقيقية، وبحاول أفهم المفاهيم والأنماط والأخطاء ورا كل كود، مش أوصل لنتيجة وبس.
+
 ## 🎯 What I care about
 
 - 🧹 **Clean data work:** EDA, feature engineering, and avoiding data leakage
@@ -52,7 +54,7 @@ I learn Machine Learning by building projects that solve realistic problems, not
 
 <div align="center">
 
-<img src="stats.svg" width="495" alt="GitHub stats" />
+<img src="https://raw.githubusercontent.com/abo3rb-ml/abo3rb-ml/main/stats.svg?v=0569d6c7" width="495" alt="GitHub stats" />
 
 <img src="https://streak-stats.demolab.com?user=abo3rb-ml&hide_border=true&background=14213D&ring=F2A33A&fire=F2A33A&currStreakNum=F7F3E8&sideNums=F7F3E8&currStreakLabel=F2A33A&sideLabels=F7F3E8&dates=F7F3E8&border_radius=12" alt="Streak stats" />
 
@@ -68,11 +70,16 @@ I learn Machine Learning by building projects that solve realistic problems, not
 
 ## 🚀 My projects
 
+Every project starts with a real problem and ends with documented lessons: the concepts, the results, and the mistakes. My latest work appears below automatically.
+
 <!-- PROJECTS:START -->
-- [**test-linear-regression**](https://github.com/abo3rb-ml/test-linear-regression) — Test project: Linear Regression from scratch (Python)
-- [**test-nyc-taxi-eda**](https://github.com/abo3rb-ml/test-nyc-taxi-eda) — Test project: EDA on NYC taxi trips (Python)
+_Projects will appear here as I build them._
 <!-- PROJECTS:END -->
 
-More in the pinned repositories on my profile.
+<div align="center">
+
+<a href="https://github.com/abo3rb-ml?tab=repositories"><img src="https://img.shields.io/badge/Browse_all_repositories-14213D?style=for-the-badge&logo=github&logoColor=F2A33A" alt="Browse all repositories" /></a>
+
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=14213D&height=100&section=footer" width="100%" alt="" />
