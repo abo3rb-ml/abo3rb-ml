@@ -71,6 +71,8 @@ I learn Machine Learning by building projects that solve realistic problems, not
 Every project starts with a real problem and ends with documented lessons: the concepts, the results, and the mistakes. My latest work appears below automatically.
 
 <!-- PROJECTS:START -->
+- [**kmeans-rfm-segmentation**](https://github.com/abo3rb-ml/kmeans-rfm-segmentation) (Python)
+- [**classification-from-scratch**](https://github.com/abo3rb-ml/classification-from-scratch) (Python)
 - [**linear-regression-scratch**](https://github.com/abo3rb-ml/linear-regression-scratch) — A deep dive into the math behind Linear Regression. Implemented Normal Equation and Gradient Descent from scratch using pure NumPy, added L1/L2 regularization, and benchmarked the results against Scikit-Learn. (Python)
 - [**ames-housing-eda**](https://github.com/abo3rb-ml/ames-housing-eda) — Exploratory Data Analysis (EDA) on the Ames Housing dataset. Features data cleaning, handling missing values/outliers, and a 6-chart non-technical report to help buyers evaluate real estate prices. (Python)
 - [**nyc-taxi-analysis**](https://github.com/abo3rb-ml/nyc-taxi-analysis) — Exploratory data analysis of NYC taxi trips to uncover peak demand hours, daily anomalies, and driver allocation insights. (Python)
