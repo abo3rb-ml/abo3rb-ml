@@ -71,12 +71,12 @@ I learn Machine Learning by building projects that solve realistic problems, not
 Every project starts with a real problem and ends with documented lessons: the concepts, the results, and the mistakes. My latest work appears below automatically.
 
 <!-- PROJECTS:START -->
+- [**classification-from-scratch**](https://github.com/abo3rb-ml/classification-from-scratch) (Python)
 - [**end-to-end-ml-capstone**](https://github.com/abo3rb-ml/end-to-end-ml-capstone)
 - [**sales-forecasting-time-series**](https://github.com/abo3rb-ml/sales-forecasting-time-series)
 - [**ab-testing-cookie-cats**](https://github.com/abo3rb-ml/ab-testing-cookie-cats)
 - [**credit-scoring-shap**](https://github.com/abo3rb-ml/credit-scoring-shap)
 - [**text-classification-error-analysis**](https://github.com/abo3rb-ml/text-classification-error-analysis)
-- [**hyperparameter-tuning-race**](https://github.com/abo3rb-ml/hyperparameter-tuning-race)
 <!-- PROJECTS:END -->
 
 <div align="center">
